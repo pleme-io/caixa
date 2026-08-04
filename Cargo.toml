@@ -82,11 +82,9 @@ ropey = "1"
 tatara-lisp = "0.3.26"
 # Remaining pleme-io git deps. Consumers outside pleme-io drive the Nix flake,
 # which pins these via inputs.
-# tatara-process not on crates.io yet — optional, off by default.
-tatara-process = { version = "0.2", optional = true }
+tatara-process = "0.2"
 caixa-tatara = { path = "caixa-tatara", version = "0.1.0" }
-# iac-forge not on crates.io yet — optional, off by default.
-iac-forge = { version = "0.1", optional = true }
+iac-forge = "0.1"
 gen-platform = "0.1"
 gen-types = "0.1"
 canteiro-types = "0.1"
